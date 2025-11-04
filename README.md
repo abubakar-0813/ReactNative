@@ -1,2 +1,0 @@
-# ReactNative
-Recipe App
